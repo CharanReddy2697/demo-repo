@@ -1,3 +1,3 @@
 # demo-repo
 Demo repository
-Author Charan
+Author Charan Kumar Reddy
